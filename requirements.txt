@@ -1,0 +1,11 @@
+numpy
+pandas
+opencv-python
+pillow
+torch
+torchvision
+ultralytics
+tqdm
+streamlit
+flask
+fer
